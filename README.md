@@ -1,3 +1,8 @@
-football  sports-analytics  computer-vision  yolov8  object-tracking  bytetrack  
-paddleocr  streamlit  fastapi  celery  python  deep-learning  pose-estimation  
-heatmap  pass-network  sports-science  player-tracking  jersey-detection
+# pytest cache directory #
+
+This directory contains data from the pytest's cache plugin,
+which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
+
+**Do not** commit this to version control.
+
+See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.

@@ -1,0 +1,17 @@
+[server]
+maxUploadSize = 2000
+headless = true
+enableCORS = true
+enableXsrfProtection = false
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#C9A84C"
+backgroundColor = "#0A0805"
+secondaryBackgroundColor = "#12100A"
+textColor = "#E8DFC0"
+font = "sans serif"
